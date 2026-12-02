@@ -8,27 +8,20 @@ Passionate about modern software architecture, automation, and exploring how AI 
 
 🛠️ Tech Stack
 
-Backend: C#, .NET, ASP.NET Core, Node.js, Python
+* Backend: C#, .NET, ASP.NET Core, Node.js, Python
+* Frontend: React.js, TypeScript, JavaScript, Angular
+* Databases: SQL Server, PostgreSQL, MongoDB, Oracle
+* Cloud & DevOps: Azure, AWS, Docker, Kubernetes, GitHub Actions
+* Testing: Playwright, Selenium, Cypress, NUnit
 
-Frontend: React.js, TypeScript, JavaScript, Angular
-
-Databases: SQL Server, PostgreSQL, MongoDB, Oracle
-
-Cloud & DevOps: Azure, AWS, Docker, Kubernetes, GitHub Actions
-
-Testing: Playwright, Selenium, Cypress, NUnit
-
-AI: Generative AI, LLMs, AI Agents, RAG
+* AI: Generative AI, LLMs, AI Agents, RAG
 
 🚀 Current Interests
 
-AI-powered applications and Agentic AI
-
-Cloud-native architectures and distributed systems
-
-Modern .NET and full-stack development
-
-Software automation and DevOps
+* AI-powered applications and Agentic AI
+* Cloud-native architectures and distributed systems
+* Modern .NET and full-stack development
+* Software automation and DevOps
 
 💡 Philosophy
 
