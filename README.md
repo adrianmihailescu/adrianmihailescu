@@ -13,7 +13,6 @@ Passionate about modern software architecture, automation, and exploring how AI 
 * Databases: SQL Server, PostgreSQL, MongoDB, Oracle
 * Cloud & DevOps: Azure, AWS, Docker, Kubernetes, GitHub Actions
 * Testing: Playwright, Selenium, Cypress, NUnit
-
 * AI: Generative AI, LLMs, AI Agents, RAG
 
 🚀 Current Interests
